@@ -36,4 +36,4 @@ GitHub: https://github.com/efegorgulu
 
 ## License
 This project is intended for **educational and portfolio purposes only**.  
-It is **not affiliated with, endorsed by, or associated with any real e-commerce brand or company**.# Udemigyol-E-Commerce-Web-Interface
+It is **not affiliated with, endorsed by, or associated with any real e-commerce brand or company**.
